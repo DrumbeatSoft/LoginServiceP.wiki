@@ -15,7 +15,8 @@ LoginService.getConfig()
   * @param account  手机号/账号/邮箱号/身份证号
   * @param callback
   */
-LoginService.getTenantList(String account, LoginService.Callback<List<TenantBean.ResultBean>> callback)
+LoginService.getTenantList(String account, 
+                           LoginService.Callback<List<TenantBean.ResultBean>> callback)
 ```
 ### 设置租户
 ```
@@ -27,7 +28,8 @@ LoginService.getTenantId()
 ```
 ### App登录
 ```
-LoginService.login(String account, String password, LoginService.Callback<LoginBean> callback)
+LoginService.login(String account, String password, 
+                   LoginService.Callback<LoginBean> callback)
 ```
 ### Web登录（扫描二维码）
 ```
@@ -38,17 +40,21 @@ LoginService.login(String account, String password, LoginService.Callback<LoginB
   * @param userId   从二维码中扫出的userId
   * @param callback
   */
-LoginService.loginQrcode(Activity activity, String centralizerToken, String userId, LoginService.Callback callback)
+LoginService.loginQrcode(Activity activity, String centralizerToken, String userId, 
+                         LoginService.Callback callback)
 ```
 ### 检查密码是否过期
 ```
-LoginService.checkPasswordExpire(String centralizerToken, LoginService.Callback<Boolean> callback)
+LoginService.checkPasswordExpire(String centralizerToken, 
+                                 LoginService.Callback<Boolean> callback)
 ```
 ### 查询用户信息
 ```
-LoginService.getUserInfo(String centralizerToken, LoginService.Callback<UserInfoBean.ResultBean> callback)
+LoginService.getUserInfo(String centralizerToken, 
+                         LoginService.Callback<UserInfoBean.ResultBean> callback)
 ```
 ### 修改密码
 ```
-LoginService.modifyPassword(String centralizerToken, String oldPwd, String newPwd, LoginService.Callback<Boolean> callback)
+LoginService.modifyPassword(String centralizerToken, String oldPwd, String newPwd, 
+                            LoginService.Callback<Boolean> callback)
 ```
