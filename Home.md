@@ -28,10 +28,12 @@ dependencies {
 LoginService.setConfig(ServiceConfig.newBuilder()
                         .setAppId(String appId)
                         .setBaseUrl(String baseUrl)
+                        .setTokenCallback(TokenCallback tokenCallback)
                         .build());
 ```
 * appId：应用标识，公司各应用有各自的appId
 * baseUrl：要访问的中台服务器的baseUrl，形如："http://192.168.20.233:30060/" （测试时用此url）
+* tokenCallback：中台Token失效的回调接口
 
 # [独立App](https://github.com/ZuoHailong/LoginServiceP/wiki/%E7%8B%AC%E7%AB%8BApp)
 ### 查询初始化配置数据
