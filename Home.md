@@ -56,6 +56,7 @@ LoginService.getConfig()
 LoginService.getTenantList(String account, 
                            LoginService.Callback<List<TenantBean.ResultBean>> callback)
 ```
+注意：此 Api 的 onFailure() 回调不需要处理，因为不会走此回调，所有异常都会在 onSuccess() 以返回 null 的方式体现。
 ### 设置租户
 ```
 LoginService.setTenantId(String tenantId)
