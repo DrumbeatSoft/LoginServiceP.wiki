@@ -97,6 +97,16 @@ LoginService.getUserInfo(String centralizerToken,
 LoginService.modifyPassword(String centralizerToken, String oldPwd, String newPwd, 
                             LoginService.Callback<Boolean> callback)
 ```
+### 获取短信验证码
+```
+LoginService.getSmsCode(String mobile, String privateKey
+                            LoginService.Callback<Boolean> callback)
+```
+### 验证短信验证码
+```
+LoginService.getSmsCode(String mobile, String smsCode, String privateKey
+                            LoginService.Callback<Boolean> callback)
+```
 
 # [GhostApp](https://github.com/ZuoHailong/LoginServiceP/wiki/GhostApp)
 ### 获取中台token
