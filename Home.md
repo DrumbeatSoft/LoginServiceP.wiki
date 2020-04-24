@@ -104,7 +104,7 @@ LoginService.getSmsCode(String mobile, String privateKey
 ```
 ### 验证短信验证码
 ```
-LoginService.getSmsCode(String mobile, String smsCode, String privateKey
+LoginService.checkSmsCode(String mobile, String smsCode, String privateKey
                             LoginService.Callback<Boolean> callback)
 ```
 
