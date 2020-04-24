@@ -18,7 +18,7 @@ allprojects {
 ```
 dependencies {
   ...
-  implementation 'com.github.ZuoHailong:LoginServiceP:0.3.9'
+  implementation 'com.github.ZuoHailong:LoginServiceP:0.4.1'
 }
 ```
 
