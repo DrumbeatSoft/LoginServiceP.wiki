@@ -68,3 +68,8 @@ LoginService.getSmsCode(String mobile, String privateKey
 LoginService.checkSmsCode(String mobile, String smsCode, String privateKey
                             LoginService.Callback<Boolean> callback)
 ```
+### 忘记密码
+```
+LoginService.forgotPassword(String mobile, String smsCode, String newPassword, 
+                                      String privateKey, Callback<Boolean> callback)
+```
