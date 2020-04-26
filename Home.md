@@ -18,7 +18,10 @@ allprojects {
 ```
 dependencies {
   ...
-  implementation 'com.github.ZuoHailong:LoginServiceP:0.4.1'
+  // 中台接口规则Version1.0
+  implementation 'com.github.ZuoHailong:LoginServiceP:0.4.2'
+  // 中台接口规则Version2.0
+  implementation 'com.github.ZuoHailong:LoginServiceP:0.4.3'
 }
 ```
 
@@ -106,6 +109,11 @@ LoginService.getSmsCode(String mobile, String privateKey
 ```
 LoginService.checkSmsCode(String mobile, String smsCode, String privateKey
                             LoginService.Callback<Boolean> callback)
+```
+### 忘记密码
+```
+LoginService.forgotPassword(String mobile, String smsCode, String newPassword, 
+                                      String privateKey, Callback<Boolean> callback)
 ```
 
 # [GhostApp](https://github.com/ZuoHailong/LoginServiceP/wiki/GhostApp)
